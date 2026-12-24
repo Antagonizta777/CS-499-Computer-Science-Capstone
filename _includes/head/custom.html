@@ -63,6 +63,22 @@
     background: #181818;
   }
 
+  #page-title a[href$="/professional-self-assessment/"]::before {
+    background: url("{{ '/assets/images/professional-self-assessment.jpg' | relative_url }}") center / cover;
+    border: 2px solid #e5e7eb;
+    border-radius: 50%;
+    content: "";
+    display: inline-block;
+    height: 3.5rem;
+    margin-right: 0.75rem;
+    vertical-align: middle;
+    width: 3.5rem;
+  }
+
+  html[data-theme="dark"] #page-title a[href$="/professional-self-assessment/"]::before {
+    border-color: #3a3a3a;
+  }
+
   html[data-theme="dark"] a,
   html[data-theme="dark"] .greedy-nav a,
   html[data-theme="dark"] .greedy-nav .visible-links a {
