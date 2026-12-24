@@ -38,13 +38,6 @@ author_profile: false
   </article>
   <article>
     <div class="portfolio-overview__assessment">
-      <img
-        src="{{ '/assets/images/professional-self-assessment.jpg' | relative_url }}"
-        alt="Cristina, computer science student"
-        width="48"
-        height="48"
-        loading="lazy"
-      >
       <div>
         <strong>Professional Assessment</strong>
         <span>Skills, goals, and career readiness</span>
