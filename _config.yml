@@ -1,3 +1,11 @@
 title: CS-499 Computer Science Capstone ePortfolio
+name: CS-499 Computer Science Capstone ePortfolio
 description: Capstone project portfolio
- theme: jekyll-theme-cayman
+url: https://antagonizta777.github.io
+baseurl: /CS-499-Computer-Science-Capstone
+remote_theme: mmistakes/minimal-mistakes
+minimal_mistakes_skin: default
+search: false
+plugins:
+  - jekyll-include-cache
+  - jekyll-remote-theme
