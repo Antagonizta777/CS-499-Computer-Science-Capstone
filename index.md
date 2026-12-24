@@ -6,13 +6,14 @@ author_profile: false
 
 <section class="portfolio-hero" aria-labelledby="portfolio-heading">
   <p class="portfolio-hero__eyebrow">Computer Science Capstone</p>
-  <h2 id="portfolio-heading">A showcase of technical growth</h2>
+  <h2 id="portfolio-heading">Software testing and automation</h2>
   <p>
-    Explore the artifacts, enhancements, and professional reflection that demonstrate
-    my readiness for careers in computer science.
+    A capstone portfolio built around CS 320 artifact development: modular Java
+    services, JUnit 5 test automation, boundary validation, and secure software practices.
   </p>
   <nav class="portfolio-hero__actions" aria-label="Portfolio sections">
-    <a class="portfolio-hero__primary" href="#capstone-artifacts">View my work</a>
+    <a class="portfolio-hero__primary" href="#capstone-artifacts">View CS 320 work</a>
+    <a class="portfolio-hero__secondary" href="https://github.com/Antagonizta777/CS-320-Software-Test-Automation-QA" target="_blank" rel="noopener">View source repository</a>
     <a class="portfolio-hero__secondary" href="#professional-assessment">Professional assessment</a>
   </nav>
 </section>
@@ -20,11 +21,11 @@ author_profile: false
 <section class="portfolio-overview" aria-label="Portfolio overview">
   <article>
     <strong>Code Review</strong>
-    <span>Analysis and improvement plan</span>
+    <span>Java service and test analysis</span>
   </article>
   <article>
     <strong>3 Enhancements</strong>
-    <span>Software, algorithms, and databases</span>
+    <span>Design, testing, and data quality</span>
   </article>
   <article>
     <strong>Professional Assessment</strong>
@@ -44,14 +45,14 @@ author_profile: false
     >
     <div class="project-card__content">
       <p class="project-card__category">Code Review</p>
-      <h3>Existing Artifact Analysis</h3>
-      <p>Review an existing project, identify areas for improvement, and document a clear enhancement strategy.</p>
+      <h3>CS 320 Artifact Review</h3>
+      <p>Analyze the Contact model and service architecture, its JUnit tests, and opportunities to improve reliability and maintainability.</p>
       <ul class="project-card__stack" aria-label="Review focus">
-        <li class="project-card__badge project-card__badge--language">Software Design</li>
-        <li class="project-card__badge project-card__badge--framework">Best Practices</li>
-        <li class="project-card__badge project-card__badge--platform">Demonstration</li>
+        <li class="project-card__badge project-card__badge--language">Java</li>
+        <li class="project-card__badge project-card__badge--framework">JUnit 5</li>
+        <li class="project-card__badge project-card__badge--platform">Code Review</li>
       </ul>
-      <a class="project-card__link" href="#code-review">Explore code review</a>
+      <a class="project-card__link" href="https://github.com/Antagonizta777/CS-320-Software-Test-Automation-QA" target="_blank" rel="noopener">View source repository</a>
     </div>
   </article>
 
@@ -65,11 +66,11 @@ author_profile: false
     <div class="project-card__content">
       <p class="project-card__category">Enhancement 1</p>
       <h3>Software Engineering and Design</h3>
-      <p>Demonstrate improved structure, maintainability, validation, and user-focused implementation.</p>
+      <p>Strengthen the model-service architecture with clearer validation, maintainable operations, and consistent testable behavior.</p>
       <ul class="project-card__stack" aria-label="Enhancement focus">
-        <li class="project-card__badge project-card__badge--language">Design</li>
-        <li class="project-card__badge project-card__badge--framework">Engineering</li>
-        <li class="project-card__badge project-card__badge--platform">Testing</li>
+        <li class="project-card__badge project-card__badge--language">Modularity</li>
+        <li class="project-card__badge project-card__badge--framework">Validation</li>
+        <li class="project-card__badge project-card__badge--platform">Maintainability</li>
       </ul>
       <a class="project-card__link" href="#enhancement-one">Explore enhancement</a>
     </div>
@@ -84,12 +85,12 @@ author_profile: false
     >
     <div class="project-card__content">
       <p class="project-card__category">Enhancement 2</p>
-      <h3>Algorithms and Data Structures</h3>
-      <p>Improve processing efficiency and showcase thoughtful algorithmic and data structure decisions.</p>
+      <h3>Algorithms and Automated Testing</h3>
+      <p>Expand JUnit coverage with boundary cases, exception behavior, equivalence partitioning, and repeatable test automation.</p>
       <ul class="project-card__stack" aria-label="Enhancement focus">
-        <li class="project-card__badge project-card__badge--language">Algorithms</li>
-        <li class="project-card__badge project-card__badge--framework">Data Structures</li>
-        <li class="project-card__badge project-card__badge--platform">Analysis</li>
+        <li class="project-card__badge project-card__badge--language">JUnit 5</li>
+        <li class="project-card__badge project-card__badge--framework">Boundary Tests</li>
+        <li class="project-card__badge project-card__badge--platform">Test Coverage</li>
       </ul>
       <a class="project-card__link" href="#enhancement-two">Explore enhancement</a>
     </div>
@@ -104,10 +105,10 @@ author_profile: false
     >
     <div class="project-card__content">
       <p class="project-card__category">Enhancement 3</p>
-      <h3>Databases</h3>
-      <p>Strengthen data management, security, reliability, and the ability to answer meaningful queries.</p>
+      <h3>Data Integrity and Security</h3>
+      <p>Improve data handling and protection with unique identifiers, defensive validation, predictable failures, and dependency analysis.</p>
       <ul class="project-card__stack" aria-label="Enhancement focus">
-        <li class="project-card__badge project-card__badge--language">Database</li>
+        <li class="project-card__badge project-card__badge--language">Data Integrity</li>
         <li class="project-card__badge project-card__badge--framework">Security</li>
         <li class="project-card__badge project-card__badge--platform">Data Analysis</li>
       </ul>
