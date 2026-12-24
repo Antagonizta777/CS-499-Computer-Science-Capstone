@@ -113,8 +113,98 @@
   .project-grid {
     display: grid;
     gap: 1.25rem;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
     margin: 1.5rem 0;
+  }
+
+  .section-heading {
+    grid-column: 1 / -1;
+    margin: 0;
+  }
+
+  .portfolio-hero {
+    border-left: 4px solid #5269c7;
+    margin: 0 0 1.5rem;
+    padding: 0.25rem 0 0.25rem 1.25rem;
+  }
+
+  .portfolio-hero__eyebrow,
+  .project-card__category {
+    color: #5269c7;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    margin: 0 0 0.5rem;
+    text-transform: uppercase;
+  }
+
+  .portfolio-hero h2 {
+    margin: 0 0 0.65rem;
+  }
+
+  .portfolio-hero p:not(.portfolio-hero__eyebrow) {
+    max-width: 42rem;
+  }
+
+  .portfolio-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .portfolio-hero__primary,
+  .portfolio-hero__secondary {
+    border-radius: 0.4rem;
+    display: inline-block;
+    font-size: 0.9rem;
+    font-weight: 800;
+    padding: 0.65rem 0.9rem;
+  }
+
+  .portfolio-hero__primary {
+    background: #5269c7;
+    color: #fff !important;
+  }
+
+  .portfolio-hero__primary:hover {
+    background: #4057b4;
+  }
+
+  .portfolio-hero__secondary {
+    border: 1px solid #5269c7;
+  }
+
+  .portfolio-overview {
+    display: grid;
+    gap: 0.75rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 0 0 2rem;
+  }
+
+  .portfolio-overview article {
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid #e5e7eb;
+    border-radius: 0.65rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 1rem;
+  }
+
+  .portfolio-overview strong {
+    color: #222;
+  }
+
+  .portfolio-overview span {
+    font-size: 0.82rem;
+  }
+
+  .portfolio-assessment {
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid #e5e7eb;
+    border-radius: 0.75rem;
+    margin: 2rem 0;
+    padding: 1.25rem;
   }
 
   .project-card {
@@ -215,6 +305,29 @@
     color: #a8b7ff;
   }
 
+  html[data-theme="dark"] .portfolio-hero {
+    border-left-color: #a8b7ff;
+  }
+
+  html[data-theme="dark"] .portfolio-hero__eyebrow,
+  html[data-theme="dark"] .project-card__category {
+    color: #a8b7ff;
+  }
+
+  html[data-theme="dark"] .portfolio-overview article,
+  html[data-theme="dark"] .portfolio-assessment {
+    background: #1d1d1d;
+    border-color: #3a3a3a;
+  }
+
+  html[data-theme="dark"] .portfolio-overview strong {
+    color: #f1f1f1;
+  }
+
+  html[data-theme="dark"] .portfolio-hero__secondary {
+    border-color: #a8b7ff;
+  }
+
   .theme-toggle {
     align-items: center;
     background: #fff;
@@ -258,6 +371,14 @@
   }
 
   @media (max-width: 48em) {
+    .portfolio-overview {
+      grid-template-columns: 1fr;
+    }
+
+    .portfolio-hero {
+      padding-left: 1rem;
+    }
+
     .theme-toggle__label {
       position: absolute;
       width: 1px;
