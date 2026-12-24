@@ -18,11 +18,32 @@
     color-scheme: dark;
   }
 
+  body {
+    background: transparent;
+  }
+
+  body::before {
+    background:
+      linear-gradient(rgba(255, 255, 255, 0.74), rgba(255, 255, 255, 0.74)),
+      url("{{ '/assets/images/portfolio-background.jpg' | relative_url }}") center 35% / cover fixed;
+    content: "";
+    inset: 0;
+    pointer-events: none;
+    position: fixed;
+    z-index: -1;
+  }
+
   html[data-theme="dark"] body,
   html[data-theme="dark"] .page,
   html[data-theme="dark"] .archive {
-    background: #121212;
+    background: transparent;
     color: #e8e8e8;
+  }
+
+  html[data-theme="dark"] body::before {
+    background:
+      linear-gradient(rgba(12, 16, 28, 0.78), rgba(12, 16, 28, 0.78)),
+      url("{{ '/assets/images/portfolio-background.jpg' | relative_url }}") center 35% / cover fixed;
   }
 
   html[data-theme="dark"] .masthead,
