@@ -14,7 +14,7 @@ author_profile: false
   <nav class="portfolio-hero__actions" aria-label="Portfolio sections">
     <a class="portfolio-hero__primary" href="#capstone-artifacts">View CS 320 work</a>
     <a class="portfolio-hero__secondary" href="https://github.com/Antagonizta777/CS-320-Software-Test-Automation-QA" target="_blank" rel="noopener">View source repository</a>
-    <a class="portfolio-hero__secondary" href="#professional-assessment">Professional assessment</a>
+    <a class="portfolio-hero__secondary" href="{{ '/professional-self-assessment/' | relative_url }}">Professional assessment</a>
   </nav>
 </section>
 
@@ -52,7 +52,7 @@ author_profile: false
         <li class="project-card__badge project-card__badge--framework">JUnit 5</li>
         <li class="project-card__badge project-card__badge--platform">Code Review</li>
       </ul>
-      <a class="project-card__link" href="https://github.com/Antagonizta777/CS-320-Software-Test-Automation-QA" target="_blank" rel="noopener">View source repository</a>
+      <a class="project-card__link" href="{{ '/code-review/' | relative_url }}">Read code review</a>
     </div>
   </article>
 
@@ -72,7 +72,7 @@ author_profile: false
         <li class="project-card__badge project-card__badge--framework">Validation</li>
         <li class="project-card__badge project-card__badge--platform">Maintainability</li>
       </ul>
-      <a class="project-card__link" href="#enhancement-one">Explore enhancement</a>
+      <a class="project-card__link" href="{{ '/enhancement-one/' | relative_url }}">Explore enhancement 1</a>
     </div>
   </article>
 
@@ -92,7 +92,7 @@ author_profile: false
         <li class="project-card__badge project-card__badge--framework">Boundary Tests</li>
         <li class="project-card__badge project-card__badge--platform">Test Coverage</li>
       </ul>
-      <a class="project-card__link" href="#enhancement-two">Explore enhancement</a>
+      <a class="project-card__link" href="{{ '/enhancement-two/' | relative_url }}">Explore enhancement 2</a>
     </div>
   </article>
 
@@ -112,7 +112,7 @@ author_profile: false
         <li class="project-card__badge project-card__badge--framework">Security</li>
         <li class="project-card__badge project-card__badge--platform">Data Analysis</li>
       </ul>
-      <a class="project-card__link" href="#enhancement-three">Explore enhancement</a>
+      <a class="project-card__link" href="{{ '/enhancement-three/' | relative_url }}">Explore enhancement 3</a>
     </div>
   </article>
 </section>
@@ -123,5 +123,5 @@ author_profile: false
     A cohesive reflection on my computer science education, technical strengths,
     collaborative experience, and emerging career goals.
   </p>
-  <a class="portfolio-hero__primary" href="#professional-assessment">Read assessment</a>
+  <a class="portfolio-hero__primary" href="{{ '/professional-self-assessment/' | relative_url }}">Read assessment</a>
 </section>
