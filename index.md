@@ -49,7 +49,26 @@ author_profile: false
 <section id="capstone-artifacts" class="project-grid" aria-labelledby="artifacts-heading">
   <h2 id="artifacts-heading" class="section-heading">Capstone artifacts</h2>
 
-  <article id="code-review" class="project-card">
+  <div class="portfolio-interactions" id="portfolio-interactions" hidden>
+    <fieldset class="portfolio-control-group">
+      <legend>Filter projects</legend>
+      <button type="button" data-category-filter="all" aria-pressed="true">All projects</button>
+      <button type="button" data-category-filter="review" aria-pressed="false">Code review</button>
+      <button type="button" data-category-filter="enhancement" aria-pressed="false">Enhancements</button>
+    </fieldset>
+    <fieldset class="portfolio-control-group">
+      <legend>Explore by skill</legend>
+      <button type="button" data-skill-filter="" aria-pressed="true">All skills</button>
+      <button type="button" data-skill-filter="software-design" aria-pressed="false">Software design</button>
+      <button type="button" data-skill-filter="testing" aria-pressed="false">Testing</button>
+      <button type="button" data-skill-filter="data-structures" aria-pressed="false">Data structures</button>
+      <button type="button" data-skill-filter="databases" aria-pressed="false">Databases</button>
+      <button type="button" data-skill-filter="security" aria-pressed="false">Security</button>
+    </fieldset>
+    <p class="portfolio-interactions__status" id="project-interaction-status" aria-live="polite"></p>
+  </div>
+
+  <article id="code-review" class="project-card" data-project-category="review" data-skills="software-design testing">
     <img
       class="project-card__image"
       src="{{ '/assets/images/project-placeholder.svg' | relative_url }}"
@@ -60,6 +79,15 @@ author_profile: false
       <p class="project-card__category">Code Review</p>
       <h3>CS 320 Artifact Review</h3>
       <p>Analyze the Contact model and service architecture, its JUnit tests, and opportunities to improve reliability and maintainability.</p>
+      <p class="project-card__match" hidden>Matches selected skill</p>
+      <details class="project-card__details">
+        <summary>Review findings</summary>
+        <ul>
+          <li>Phone validation checks length but not whether all characters are digits.</li>
+          <li>Contact lookup and duplicate checks scan the list, and null inputs are not handled deliberately.</li>
+          <li>Repeated validation rules and missing-record behavior are opportunities to improve consistency.</li>
+        </ul>
+      </details>
       <ul class="project-card__stack" aria-label="Review focus">
         <li class="project-card__badge project-card__badge--language">Java</li>
         <li class="project-card__badge project-card__badge--framework">JUnit 5</li>
@@ -69,7 +97,7 @@ author_profile: false
     </div>
   </article>
 
-  <article id="enhancement-one" class="project-card">
+  <article id="enhancement-one" class="project-card" data-project-category="enhancement" data-skills="software-design testing security">
     <img
       class="project-card__image"
       src="{{ '/assets/images/project-placeholder.svg' | relative_url }}"
@@ -80,6 +108,11 @@ author_profile: false
       <p class="project-card__category">Enhancement 1</p>
       <h3>Software Engineering and Design</h3>
       <p>Strengthen the model-service architecture with clearer validation, maintainable operations, and consistent testable behavior.</p>
+      <p class="project-card__match" hidden>Matches selected skill</p>
+      <details class="project-card__details">
+        <summary>Planned improvements</summary>
+        <p>Centralize field validation, require ten-digit phone numbers, define deliberate behavior for invalid inputs and missing contacts, and test that failed updates leave existing data unchanged.</p>
+      </details>
       <ul class="project-card__stack" aria-label="Enhancement focus">
         <li class="project-card__badge project-card__badge--language">Modularity</li>
         <li class="project-card__badge project-card__badge--framework">Validation</li>
@@ -89,7 +122,7 @@ author_profile: false
     </div>
   </article>
 
-  <article id="enhancement-two" class="project-card">
+  <article id="enhancement-two" class="project-card" data-project-category="enhancement" data-skills="testing data-structures">
     <img
       class="project-card__image"
       src="{{ '/assets/images/project-placeholder.svg' | relative_url }}"
@@ -100,6 +133,11 @@ author_profile: false
       <p class="project-card__category">Enhancement 2</p>
       <h3>Algorithms and Automated Testing</h3>
       <p>Expand JUnit coverage with boundary cases, exception behavior, equivalence partitioning, and repeatable test automation.</p>
+      <p class="project-card__match" hidden>Matches selected skill</p>
+      <details class="project-card__details">
+        <summary>Planned improvements</summary>
+        <p>Replace list-based contact lookup with a map keyed by contact ID, preserve existing service operations, and use JUnit tests to verify add, find, update, delete, and duplicate-ID behavior.</p>
+      </details>
       <ul class="project-card__stack" aria-label="Enhancement focus">
         <li class="project-card__badge project-card__badge--language">JUnit 5</li>
         <li class="project-card__badge project-card__badge--framework">Boundary Tests</li>
@@ -109,7 +147,7 @@ author_profile: false
     </div>
   </article>
 
-  <article id="enhancement-three" class="project-card">
+  <article id="enhancement-three" class="project-card" data-project-category="enhancement" data-skills="databases security">
     <img
       class="project-card__image"
       src="{{ '/assets/images/project-placeholder.svg' | relative_url }}"
@@ -120,6 +158,11 @@ author_profile: false
       <p class="project-card__category">Enhancement 3</p>
       <h3>Data Integrity and Security</h3>
       <p>Improve data handling and protection with unique identifiers, defensive validation, predictable failures, and dependency analysis.</p>
+      <p class="project-card__match" hidden>Matches selected skill</p>
+      <details class="project-card__details">
+        <summary>Planned improvements</summary>
+        <p>Separate persistence from service rules with a repository interface and database-backed implementation, then verify storage, retrieval, duplicate rejection, and persistence across application runs.</p>
+      </details>
       <ul class="project-card__stack" aria-label="Enhancement focus">
         <li class="project-card__badge project-card__badge--language">Data Integrity</li>
         <li class="project-card__badge project-card__badge--framework">Security</li>

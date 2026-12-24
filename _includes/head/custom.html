@@ -138,6 +138,59 @@
     margin: 0;
   }
 
+  .portfolio-interactions {
+    display: grid;
+    gap: 1rem;
+    grid-column: 1 / -1;
+  }
+
+  .portfolio-interactions[hidden] {
+    display: none;
+  }
+
+  .portfolio-control-group {
+    border: 1px solid #d7dbea;
+    border-radius: 0.65rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0.75rem;
+  }
+
+  .portfolio-control-group legend {
+    font-weight: 800;
+    padding: 0 0.35rem;
+  }
+
+  .portfolio-control-group button {
+    background: #fff;
+    border: 1px solid #aab3cc;
+    border-radius: 999px;
+    color: #29324b;
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.85rem;
+    padding: 0.4rem 0.75rem;
+  }
+
+  .portfolio-control-group button[aria-pressed="true"] {
+    background: #5269c7;
+    border-color: #5269c7;
+    color: #fff;
+  }
+
+  .portfolio-control-group button:focus-visible,
+  .project-card__details summary:focus-visible {
+    outline: 3px solid #82aaff;
+    outline-offset: 3px;
+  }
+
+  .portfolio-interactions__status {
+    margin: 0;
+    min-height: 1.5em;
+  }
+
   .portfolio-hero {
     border-left: 4px solid #5269c7;
     display: grid;
@@ -288,6 +341,16 @@
     overflow: hidden;
   }
 
+  .project-card[hidden],
+  .project-card__match[hidden] {
+    display: none;
+  }
+
+  .project-card.is-skill-match {
+    border-color: #5269c7;
+    box-shadow: 0 0 0 3px rgba(82, 105, 199, 0.28), 0 4px 18px rgba(0, 0, 0, 0.08);
+  }
+
   .project-card__image {
     aspect-ratio: 16 / 9;
     background: #e8eaff;
@@ -307,6 +370,38 @@
 
   .project-card__content p {
     margin-bottom: 1rem;
+  }
+
+  .project-card__match {
+    background: #e8eaff;
+    border-radius: 999px;
+    color: #3346a0;
+    display: table;
+    font-size: 0.78rem;
+    font-weight: 800;
+    padding: 0.25rem 0.65rem;
+  }
+
+  .project-card__details {
+    border-top: 1px solid #e5e7eb;
+    margin: 1rem 0;
+    padding-top: 0.75rem;
+  }
+
+  .project-card__details summary {
+    color: #4057b4;
+    cursor: pointer;
+    font-weight: 700;
+  }
+
+  .project-card__details p,
+  .project-card__details ul {
+    margin-bottom: 0;
+    margin-top: 0.75rem;
+  }
+
+  .project-card__details ul {
+    padding-left: 1.25rem;
   }
 
   .project-card__stack {
@@ -353,8 +448,42 @@
     color: #e8e8e8;
   }
 
+  html[data-theme="dark"] .portfolio-control-group {
+    border-color: #484848;
+  }
+
+  html[data-theme="dark"] .portfolio-control-group button {
+    background: #262626;
+    border-color: #666;
+    color: #e8e8e8;
+  }
+
+  html[data-theme="dark"] .portfolio-control-group button[aria-pressed="true"] {
+    background: #5269c7;
+    border-color: #8193e3;
+    color: #fff;
+  }
+
+  html[data-theme="dark"] .project-card.is-skill-match {
+    border-color: #a8b7ff;
+    box-shadow: 0 0 0 3px rgba(168, 183, 255, 0.32), 0 4px 18px rgba(0, 0, 0, 0.2);
+  }
+
   html[data-theme="dark"] .project-card__content h3 {
     color: #f1f1f1;
+  }
+
+  html[data-theme="dark"] .project-card__match {
+    background: #303960;
+    color: #d8e0ff;
+  }
+
+  html[data-theme="dark"] .project-card__details {
+    border-top-color: #3a3a3a;
+  }
+
+  html[data-theme="dark"] .project-card__details summary {
+    color: #a8b7ff;
   }
 
   html[data-theme="dark"] .project-card__badge--language {
@@ -532,5 +661,95 @@
     } else if (systemTheme.addListener) {
       systemTheme.addListener(followSystemTheme);
     }
+
+    var interactions = document.getElementById("portfolio-interactions");
+    var projectSection = document.getElementById("capstone-artifacts");
+    if (!interactions || !projectSection) {
+      return;
+    }
+
+    var cards = Array.prototype.slice.call(
+      projectSection.querySelectorAll(".project-card")
+    );
+    var categoryButtons = Array.prototype.slice.call(
+      interactions.querySelectorAll("[data-category-filter]")
+    );
+    var skillButtons = Array.prototype.slice.call(
+      interactions.querySelectorAll("[data-skill-filter]")
+    );
+    var status = document.getElementById("project-interaction-status");
+    var selectedCategory = "all";
+    var selectedSkill = "";
+
+    function updateProjects() {
+      var visibleCount = 0;
+      var matchingCount = 0;
+
+      cards.forEach(function (card) {
+        var categoryMatches =
+          selectedCategory === "all" ||
+          card.getAttribute("data-project-category") === selectedCategory;
+        var skills = (card.getAttribute("data-skills") || "").split(/\s+/);
+        var skillMatches = !selectedSkill || skills.indexOf(selectedSkill) !== -1;
+        var isMatch = categoryMatches && selectedSkill && skillMatches;
+
+        card.hidden = !categoryMatches;
+        card.classList.toggle("is-skill-match", Boolean(isMatch));
+        card.querySelector(".project-card__match").hidden = !isMatch;
+
+        if (categoryMatches) {
+          visibleCount += 1;
+        }
+        if (isMatch) {
+          matchingCount += 1;
+        }
+      });
+
+      if (selectedSkill) {
+        var selectedSkillButton = skillButtons.find(function (button) {
+          return button.getAttribute("data-skill-filter") === selectedSkill;
+        });
+        var skillLabel = selectedSkillButton
+          ? selectedSkillButton.textContent.trim()
+          : "selected skill";
+        status.textContent = matchingCount
+          ? matchingCount + " matching " +
+            (matchingCount === 1 ? "project" : "projects") +
+            " highlighted for " + skillLabel + "."
+          : "No visible projects match " + skillLabel + ".";
+      } else {
+        status.textContent =
+          visibleCount + (visibleCount === 1 ? " project shown." : " projects shown.");
+      }
+    }
+
+    categoryButtons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        selectedCategory = button.getAttribute("data-category-filter");
+        categoryButtons.forEach(function (item) {
+          item.setAttribute(
+            "aria-pressed",
+            item === button ? "true" : "false"
+          );
+        });
+        updateProjects();
+      });
+    });
+
+    skillButtons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        selectedSkill = button.getAttribute("data-skill-filter");
+        skillButtons.forEach(function (item) {
+          item.setAttribute(
+            "aria-pressed",
+            item === button ? "true" : "false"
+          );
+        });
+        updateProjects();
+      });
+    });
+
+    interactions.hidden = false;
+    updateProjects();
   });
 </script>
