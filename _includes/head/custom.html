@@ -124,8 +124,26 @@
 
   .portfolio-hero {
     border-left: 4px solid #5269c7;
+    display: grid;
+    gap: 0 1rem;
+    grid-template-columns: minmax(0, 1fr) auto;
     margin: 0 0 1.5rem;
     padding: 0.25rem 0 0.25rem 1.25rem;
+  }
+
+  .portfolio-hero__intro {
+    min-width: 0;
+  }
+
+  .portfolio-profile {
+    align-self: center;
+    border: 3px solid #e5e7eb;
+    border-radius: 50%;
+    grid-column: 2;
+    grid-row: 1;
+    height: clamp(5rem, 15vw, 7.5rem);
+    object-fit: cover;
+    width: clamp(5rem, 15vw, 7.5rem);
   }
 
   .portfolio-hero__eyebrow,
@@ -150,6 +168,7 @@
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
+    grid-column: 1 / -1;
   }
 
   .portfolio-hero__primary,
@@ -309,6 +328,10 @@
     border-left-color: #a8b7ff;
   }
 
+  html[data-theme="dark"] .portfolio-profile {
+    border-color: #3a3a3a;
+  }
+
   html[data-theme="dark"] .portfolio-hero__eyebrow,
   html[data-theme="dark"] .project-card__category {
     color: #a8b7ff;
@@ -377,6 +400,10 @@
 
     .portfolio-hero {
       padding-left: 1rem;
+    }
+
+    .portfolio-hero__actions {
+      grid-column: 1 / -1;
     }
 
     .theme-toggle__label {

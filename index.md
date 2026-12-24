@@ -5,12 +5,21 @@ author_profile: false
 ---
 
 <section class="portfolio-hero" aria-labelledby="portfolio-heading">
-  <p class="portfolio-hero__eyebrow">Computer Science Capstone</p>
-  <h2 id="portfolio-heading">Software testing and automation</h2>
-  <p>
-    A capstone portfolio built around CS 320 artifact development: modular Java
-    services, JUnit 5 test automation, boundary validation, and secure software practices.
-  </p>
+  <div class="portfolio-hero__intro">
+    <p class="portfolio-hero__eyebrow">Computer Science Capstone</p>
+    <h2 id="portfolio-heading">Software testing and automation</h2>
+    <p>
+      A capstone portfolio built around CS 320 artifact development: modular Java
+      services, JUnit 5 test automation, boundary validation, and secure software practices.
+    </p>
+  </div>
+  <img
+    class="portfolio-profile"
+    src="{{ '/assets/images/profile.jpg' | relative_url }}"
+    alt="Cristina, computer science student"
+    width="120"
+    height="120"
+  >
   <nav class="portfolio-hero__actions" aria-label="Portfolio sections">
     <a class="portfolio-hero__primary" href="#capstone-artifacts">View CS 320 work</a>
     <a class="portfolio-hero__secondary" href="https://github.com/Antagonizta777/CS-320-Software-Test-Automation-QA" target="_blank" rel="noopener">View source repository</a>
