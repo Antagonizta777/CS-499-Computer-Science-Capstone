@@ -37,8 +37,19 @@ author_profile: false
     <span>Design, testing, and data quality</span>
   </article>
   <article>
-    <strong>Professional Assessment</strong>
-    <span>Skills, goals, and career readiness</span>
+    <div class="portfolio-overview__assessment">
+      <img
+        src="{{ '/assets/images/professional-self-assessment.jpg' | relative_url }}"
+        alt="Cristina, computer science student"
+        width="48"
+        height="48"
+        loading="lazy"
+      >
+      <div>
+        <strong>Professional Assessment</strong>
+        <span>Skills, goals, and career readiness</span>
+      </div>
+    </div>
   </article>
 </section>
 
@@ -127,10 +138,20 @@ author_profile: false
 </section>
 
 <section id="professional-assessment" class="portfolio-assessment">
-  <h2>Professional Self-Assessment</h2>
-  <p>
-    A cohesive reflection on my computer science education, technical strengths,
-    collaborative experience, and emerging career goals.
-  </p>
-  <a class="portfolio-hero__primary" href="{{ '/professional-self-assessment/' | relative_url }}">Read assessment</a>
+  <img
+    class="portfolio-assessment__image"
+    src="{{ '/assets/images/professional-self-assessment.jpg' | relative_url }}"
+    alt="Cristina, computer science student"
+    width="96"
+    height="96"
+    loading="lazy"
+  >
+  <div class="portfolio-assessment__content">
+    <h2>Professional Self-Assessment</h2>
+    <p>
+      A cohesive reflection on my computer science education, technical strengths,
+      collaborative experience, and emerging career goals.
+    </p>
+    <a class="portfolio-hero__primary" href="{{ '/professional-self-assessment/' | relative_url }}">Read assessment</a>
+  </div>
 </section>
