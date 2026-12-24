@@ -89,6 +89,111 @@
     border-top-color: #3a3a3a;
   }
 
+  .project-grid {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    margin: 1.5rem 0;
+  }
+
+  .project-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    color: #333;
+    max-width: 440px;
+    overflow: hidden;
+  }
+
+  .project-card__image {
+    aspect-ratio: 16 / 9;
+    background: #e8eaff;
+    display: block;
+    object-fit: cover;
+    width: 100%;
+  }
+
+  .project-card__content {
+    padding: 1.25rem;
+  }
+
+  .project-card__content h3 {
+    color: #222;
+    margin-top: 0;
+  }
+
+  .project-card__content p {
+    margin-bottom: 1rem;
+  }
+
+  .project-card__stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 0 0 1rem;
+    padding: 0;
+  }
+
+  .project-card__badge {
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: 1.4;
+    padding: 0.25rem 0.65rem;
+  }
+
+  .project-card__badge--language {
+    background: #e0f2fe;
+    color: #075985;
+  }
+
+  .project-card__badge--framework {
+    background: #dcfce7;
+    color: #166534;
+  }
+
+  .project-card__badge--platform {
+    background: #fef3c7;
+    color: #92400e;
+  }
+
+  .project-card__link {
+    color: #5269c7;
+    font-size: 0.9rem;
+    font-weight: 700;
+  }
+
+  html[data-theme="dark"] .project-card {
+    background: #1d1d1d;
+    border-color: #3a3a3a;
+    color: #e8e8e8;
+  }
+
+  html[data-theme="dark"] .project-card__content h3 {
+    color: #f1f1f1;
+  }
+
+  html[data-theme="dark"] .project-card__badge--language {
+    background: #12364a;
+    color: #bae6fd;
+  }
+
+  html[data-theme="dark"] .project-card__badge--framework {
+    background: #173923;
+    color: #bbf7d0;
+  }
+
+  html[data-theme="dark"] .project-card__badge--platform {
+    background: #49370e;
+    color: #fde68a;
+  }
+
+  html[data-theme="dark"] .project-card__link {
+    color: #a8b7ff;
+  }
+
   .theme-toggle {
     align-items: center;
     background: #fff;
