@@ -73,8 +73,8 @@ security outcomes.
 
 ### Artifact files
 
-- [SQLite repository implementation](https://github.com/Antagonizta777/CS-320-1/blob/main/CS499/src/main/java/edu/snhu/cs499/contact/SQLiteContactRepository.java)
-- [Repository contract](https://github.com/Antagonizta777/CS-320-1/blob/main/CS499/src/main/java/edu/snhu/cs499/contact/ContactRepository.java)
-- [SQLite JUnit tests](https://github.com/Antagonizta777/CS-320-1/blob/main/CS499/src/test/java/edu/snhu/cs499/contact/SQLiteContactRepositoryTest.java)
+- [SQLite repository implementation](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/blob/main/artifacts/enhanced/src/main/java/edu/snhu/cs499/contact/SQLiteContactRepository.java)
+- [Repository contract](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/blob/main/artifacts/enhanced/src/main/java/edu/snhu/cs499/contact/ContactRepository.java)
+- [SQLite JUnit tests](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/blob/main/artifacts/enhanced/src/test/java/edu/snhu/cs499/contact/SQLiteContactRepositoryTest.java)
 
 [Back to the portfolio]({{ '/' | relative_url }})

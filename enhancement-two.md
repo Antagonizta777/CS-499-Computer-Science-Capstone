@@ -65,8 +65,8 @@ security outcomes.
 
 ### Artifact files
 
-- [Algorithm and complexity analysis](https://github.com/Antagonizta777/CS-320-1/blob/main/CS499/section-3-algorithms/algorithm-analysis.md)
-- [Directory implementation](https://github.com/Antagonizta777/CS-320-1/blob/main/CS499/src/main/java/edu/snhu/cs499/contact/ContactDirectory.java)
-- [In-memory repository](https://github.com/Antagonizta777/CS-320-1/blob/main/CS499/src/main/java/edu/snhu/cs499/contact/InMemoryContactRepository.java)
+- [Algorithm and complexity analysis](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/blob/main/artifacts/enhanced/section-3-algorithms/algorithm-analysis.md)
+- [Directory implementation](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/blob/main/artifacts/enhanced/src/main/java/edu/snhu/cs499/contact/ContactDirectory.java)
+- [In-memory repository](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/blob/main/artifacts/enhanced/src/main/java/edu/snhu/cs499/contact/InMemoryContactRepository.java)
 
 [Back to the portfolio]({{ '/' | relative_url }})

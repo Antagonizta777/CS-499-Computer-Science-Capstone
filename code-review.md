@@ -33,7 +33,13 @@ the findings and completed follow-through.
 
 The tests cover important valid and invalid cases. I would extend them with boundary-valid values, ten-character non-digit phone values, `null` passed to service methods, and updates that fail validation without changing the contact. I would also add a test that makes the chosen missing-contact update behavior clear. These cases connect tests directly to the review findings rather than relying on a coverage percentage alone.
 
-This review is based on the `Contact.java`, `ContactService.java`, `ContactTest.java`, and `ContactServiceTest.java` files in my [CS 320 project repository](https://github.com/Antagonizta777/CS-320-Software-Test-Automation-QA). The repository contains the Contact implementation; my CS 320 reflection also discusses the broader Contact, Task, and Appointment testing coursework.
+This review is based on the preserved original `Contact.java`,
+`ContactService.java`, `ContactTest.java`, and `ContactServiceTest.java` files
+in the [original CS-320 project repository](https://github.com/Antagonizta777/CS-320-Software-Test-Automation-QA).
+Copies are also included in this ePortfolio under
+[`Original and Enhanced Artifacts`]({{ '/artifacts/' | relative_url }}). The repository contains the Contact
+implementation; my CS 320 reflection also discusses the broader Contact,
+Task, and Appointment testing coursework.
 
 ## Completed enhancement plan
 
@@ -47,7 +53,7 @@ as a separate artifact:
 3. **Database integration:** a SQLite repository uses parameterized SQL,
    primary-key uniqueness, and database constraints to persist contacts.
 
-The completed source and executable test evidence are available on the
-[CS-320-1 repository](https://github.com/Antagonizta777/CS-320-1).
+The completed source and executable test evidence are available in the
+[original and enhanced artifact library]({{ '/artifacts/' | relative_url }}).
 
 [Back to the portfolio]({{ '/' | relative_url }})

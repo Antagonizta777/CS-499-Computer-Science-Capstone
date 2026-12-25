@@ -78,9 +78,9 @@ separate requirement to obtain from an actual reviewer.
 
 ### Artifact files
 
-- [Enhanced Contact model](https://github.com/Antagonizta777/CS-320-1/blob/main/CS499/src/main/java/edu/snhu/cs499/contact/Contact.java)
-- [In-memory repository](https://github.com/Antagonizta777/CS-320-1/blob/main/CS499/src/main/java/edu/snhu/cs499/contact/InMemoryContactRepository.java)
-- [SQLite repository](https://github.com/Antagonizta777/CS-320-1/blob/main/CS499/src/main/java/edu/snhu/cs499/contact/SQLiteContactRepository.java)
-- [Enhancement narrative and evidence](https://github.com/Antagonizta777/CS-320-1/tree/main/CS499)
+- [Enhanced Contact model](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/blob/main/artifacts/enhanced/src/main/java/edu/snhu/cs499/contact/Contact.java)
+- [In-memory repository](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/blob/main/artifacts/enhanced/src/main/java/edu/snhu/cs499/contact/InMemoryContactRepository.java)
+- [SQLite repository](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/blob/main/artifacts/enhanced/src/main/java/edu/snhu/cs499/contact/SQLiteContactRepository.java)
+- [Enhancement narrative and evidence](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/tree/main/artifacts/enhanced)
 
 [Back to the portfolio]({{ '/' | relative_url }})
