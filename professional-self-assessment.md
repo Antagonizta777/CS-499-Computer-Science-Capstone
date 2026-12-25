@@ -4,20 +4,120 @@ title: "Professional Self-Assessment"
 permalink: /professional-self-assessment/
 ---
 
-As I approach completion of my computer science degree, I see my development progressing from programming fundamentals to system design, testing, and integration. My Project Management for STEM concentration has strengthened my ability to balance requirements, priorities, measurable progress, and technical implementation. This portfolio reflects growth across software design; algorithmic problem-solving; databases; security; artificial intelligence; mobile/web development; interactive graphics. I am especially interested in developing applications and games. My goal is to continue growing as a software developer who contributes throughout the development lifecycle.
+Completing my computer science coursework and building this ePortfolio has
+changed how I approach software. I entered the program with practical experience
+from previous jobs, and the courses helped me turn that experience into a
+repeatable engineering process: understand the requirement, separate
+responsibilities, consider risk, implement a focused solution, and verify it.
+The capstone has also made my professional goals more concrete. I want to grow
+as a software developer who can communicate trade-offs, build maintainable
+systems, and adapt to unfamiliar technologies.
 
-The CS 320 Contact Service is a strong foundation for this capstone because it connects software implementation to requirements and automated testing. The Java model validates contact data, the service manages contact operations, and the JUnit 5 tests check both successful behavior and invalid inputs. My CS 320 reflection also discusses testing Contact, Task, and Appointment services, including boundary cases, duplicate identifiers, and appointment-date rules. Reviewing the code has helped me recognize that quality requires more than a passing test suite: requirements must be enforced precisely, APIs should behave deliberately for invalid or missing data, and tests should cover meaningful edge cases. The planned capstone enhancements will build on those lessons by improving the design, choosing a more scalable data structure, and adding persistent storage.
+My work experience has also influenced the way I collaborate. It has taught me
+to respect procedures, respond to feedback, communicate progress, and consider
+how a technical decision affects the people who depend on it. SNHU coursework
+gave those instincts a technical vocabulary and a formal process. In CS-255,
+for example, the DriverPass work required translating a client's needs into
+requirements, roles, and system features. The result was a reminder that
+successful software begins with understanding the audience, not simply writing
+code.
 
-Several other projects show how I apply problem-solving to different technical areas. In CS 300, I compared data structures and built a C++ course planner using a binary search tree, which strengthened my understanding of lookup, ordering, and runtime tradeoffs. In CS 340, I connected a Python CRUD module to a MongoDB-backed dashboard so users could filter and visualize animal records for rescue work. My Travlr project extends this full-stack experience through an Angular interface, Express API, MongoDB data models, account and booking workflows, and automated route and API checks. Together, these projects have taught me to consider how data is structured, accessed, validated, and presented to users.
+## Collaborating in a team environment
 
-Reliability and security are also important parts of my professional practice. The CS 305 security assessment gave me experience reviewing a Spring Boot application for risks involving APIs, input validation, cryptography, and dependencies, and documenting possible mitigations. In CS 320, I used JUnit to check expected behavior and failure cases. My CS 360 mobile project added hands-on experience with Java, SQLite, input handling, and functional testing. These experiences have taught me to think about how a system can fail, how sensitive information should be protected, and how testing can provide evidence that requirements are being met. I also recognize that unit tests alone are not enough; larger systems need integration, security, and user-focused testing as appropriate.
+The CS-320 reflection and code-review work emphasized validation rules, test
+cases, and clear separation between model and service behavior. My collaboration
+evidence is strongest when design decisions are documented and reviewable. The
+portfolio includes a code-review workflow and stakeholder-oriented findings,
+but I should not claim that a human review occurred unless I retain documented
+review comments and a reviewer response.
 
-My work in other areas has made me more adaptable. In CS 370, I developed a Q-learning training function for a maze agent using exploration, replay memory, a target network, and progress measures. In CS 330, I created an interactive 3D workspace and iterated on geometry, textures, lighting, and animation. My C++ Brick Blaster project required extending existing game code and observing how changes to physics and gameplay affected the player experience. My earlier Python projects, including WeatherWise and Jane Versus Bigfoot, gave me practice with API data, input handling, and evolving a program toward a more modular design. These projects reflect my interest in application development, artificial intelligence, and game development, while also showing that I am willing to learn unfamiliar tools and revise my approach.
+In professional work, I will use small, focused changes, repeatable tests,
+explicit trade-offs, and clear explanations for both technical and nontechnical
+audiences. The Travlr project also demonstrates full-stack collaboration concepts
+through an Angular interface, Express API, MongoDB models, account workflows,
+and route/API checks.
 
-My approach to user needs has also developed through analysis and design work. For the DriverPass system-design project, I translated a client's goals into requirements, user roles, and system features. In the CS 307 Fretless task-management project, I considered users who may benefit from a simpler, lower-friction experience and focused on clear task identifiers and progress indicators. These experiences remind me that software is successful not only when it works technically, but when it addresses a real need and communicates clearly to the people using it.
+## Communicating with stakeholders
 
-Across these projects, I have learned to break problems into manageable parts, use documentation and feedback when I encounter unfamiliar concepts, and test changes as I work. I have also identified areas where I want to continue improving: writing more consistent, modern code; documenting design decisions; testing interactions between components; and measuring performance instead of assuming an optimization is effective. I plan to keep strengthening these habits through careful code review, automated testing, and continued practice with secure and maintainable design.
+The professional self-assessment and enhancement narratives use a direct
+ePortfolio structure: original artifact, finding, implementation, evidence,
+trade-off, and reflection. The stakeholder brief for the enhanced Contact
+Service identifies the audience, the API behavior, and the in-memory limitation.
+It does not oversell the solution as production-ready.
 
-This ePortfolio brings together evidence of my ability to analyze requirements, design and implement software, work with algorithms and data, test functionality, and consider security and usability. It also represents a learner who is still developing: I can identify limitations in my earlier work and use them to guide focused improvements. As I move toward a professional career in software development, I hope to apply this foundation to building reliable, useful applications and interactive experiences while continuing to grow in software engineering, web development, AI, and games.
+This communication style is supported by the CS-255 system-analysis work and
+CS-307 Fretless task-management project. I have learned to explain decisions
+in terms of user needs and measurable behavior, not just implementation details.
+
+## Data structures and algorithms
+
+In CS-300, the course planner showed how a binary search tree affects lookup,
+ordering, and runtime. In the Brick Blaster project, changes to physics,
+collision behavior, and gameplay objects required observing how implementation
+choices affected the player experience. In CS-370, the Q-learning maze project
+required replay memory, an exploration policy, a target network, and measurable
+training progress.
+
+The CS-499 algorithm enhancement applies those lessons to the Contact Service:
+ID lookup is indexed with a `LinkedHashMap` instead of scanning an `ArrayList`.
+The expected cost for lookup, duplicate detection, update, and deletion is
+constant time, while listing remains linear. The implementation also preserves
+insertion order. The portfolio does not claim a measured performance gain
+because no benchmark is included.
+
+## Software engineering and databases
+
+The CS-320 artifact demonstrates model-service separation and JUnit 5 testing.
+The enhancement centralizes validation, makes contacts immutable, validates
+updates before state changes, and separates persistence from service logic
+through a repository interface.
+
+For databases, I used evidence from multiple course projects: CS-360 used
+SQLite with input handling and functional testing; CS-340 connected a Python
+CRUD module to MongoDB-backed animal rescue data; and Travlr combined MongoDB
+with Mongoose and a full-stack interface. The CS-499 database enhancement uses
+SQLite for a self-contained Java implementation with a primary key,
+parameterized statements, field constraints, and temporary-database tests.
+
+The enhancement added persistence across repository instances, while the
+repository contract allows in-memory or database implementations to be tested
+separately. It does not add authentication or encryption, and the portfolio
+identifies those as remaining production requirements.
+
+## Security
+
+The CS-305 project gave me experience reviewing a Spring Boot application for
+API, input-validation, cryptography, and dependency risks. CS-320 taught me
+to test valid and invalid behavior instead of assuming that functional examples
+prove correctness. CS-499 builds on those lessons with allowlisted IDs,
+ASCII-only ten-digit phones, nonblank names and addresses, immutable contact
+objects, parameterized SQLite statements, and database constraints.
+
+My current security mindset is to define the trust boundary first. Validation
+does not replace authentication or authorization. Parameterized SQL does not
+replace encrypted storage or access control. Unit tests demonstrate specific
+behaviors, but they do not prove overall security.
+
+## Portfolio synthesis
+
+The three artifacts are one coherent set rather than unrelated improvements:
+
+- **Software engineering and design** makes the contact model consistent,
+  encapsulated, and independently testable.
+- **Algorithms and data structures** improves common ID operations and explains
+  their complexity and trade-offs.
+- **Database integration** preserves contact data beyond application lifetime
+  and protects integrity through constraints and parameterized operations.
+
+Together, they demonstrate growth from basic class validation to a modular
+artifact with testable rules, scalable in-memory lookup, and persistent storage.
+They also show remaining limitations: a desktop UI was not part of the original
+artifact, the database lacks production authentication and encryption, and a
+real human code review should be preserved as evidence rather than inferred.
+
+As I enter the computer science field, I will continue building in this pattern:
+start with stakeholder and requirement context, choose the simplest appropriate
+design, consider security and maintainability, automate meaningful checks, and
+communicate limitations honestly.
 
 [Back to the portfolio]({{ '/' | relative_url }})

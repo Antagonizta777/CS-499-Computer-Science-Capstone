@@ -22,6 +22,7 @@ author_profile: false
   >
   <nav class="portfolio-hero__actions" aria-label="Portfolio sections">
     <a class="portfolio-hero__primary portfolio-hero__assessment-link" href="{{ '/professional-self-assessment/' | relative_url }}">Professional Assessment</a>
+    <a class="portfolio-hero__secondary" href="{{ '/artifacts/' | relative_url }}">Original and Enhanced Artifacts</a>
     <a class="portfolio-hero__secondary" href="https://github.com/Antagonizta777/CS-320-Software-Test-Automation-QA" target="_blank" rel="noopener">View CS 320 Repository</a>
     <a class="portfolio-hero__secondary" href="https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone" target="_blank" rel="noopener">View Source Repository</a>
   </nav>
@@ -107,18 +108,18 @@ author_profile: false
     <div class="project-card__content">
       <p class="project-card__category">Enhancement 1</p>
       <h3>Software Engineering and Design</h3>
-      <p>Strengthen the Java model-service design and plan a clear JavaFX interface for viewing and managing contacts.</p>
+      <p>Strengthen the Java model-service design with centralized validation, immutable contacts, and repository separation.</p>
       <p class="project-card__match" hidden>Matches selected skill</p>
       <details class="project-card__details">
-        <summary>Planned improvements</summary>
-        <p>Centralize field validation, require ten-digit phone numbers, and define behavior for invalid inputs and missing contacts. Plan a JavaFX interface with a searchable contact table, clear add/edit forms, inline validation feedback, and delete confirmation. Keep the UI separate from the service and route changes through its existing operations.</p>
+        <summary>Implemented improvements</summary>
+        <p>Centralized field validation, required ten ASCII digits for phones, made contacts immutable, validated updates before state changes, defined missing-ID behavior, and separated persistence behind a repository contract. The enhanced model and repository pass 39 in-memory checks.</p>
       </details>
       <ul class="project-card__stack" aria-label="Enhancement focus">
         <li class="project-card__badge project-card__badge--language">Modularity</li>
         <li class="project-card__badge project-card__badge--framework">Validation</li>
         <li class="project-card__badge project-card__badge--platform">Maintainability</li>
       </ul>
-      <a class="project-card__link" href="{{ '/enhancement-one/' | relative_url }}">Explore enhancement 1</a>
+      <a class="project-card__link" href="{{ '/enhancement-one/' | relative_url }}">Review implemented enhancement 1</a>
     </div>
   </article>
 
@@ -132,18 +133,18 @@ author_profile: false
     <div class="project-card__content">
       <p class="project-card__category">Enhancement 2</p>
       <h3>Algorithms and Automated Testing</h3>
-      <p>Expand JUnit coverage with boundary cases, exception behavior, equivalence partitioning, and repeatable test automation.</p>
+      <p>Replace list-based ID lookup with a map-backed index and explain algorithmic trade-offs with repeatable checks.</p>
       <p class="project-card__match" hidden>Matches selected skill</p>
       <details class="project-card__details">
-        <summary>Planned improvements</summary>
-        <p>Replace list-based contact lookup with a map keyed by contact ID, preserve existing service operations, and use JUnit tests to verify add, find, update, delete, and duplicate-ID behavior.</p>
+        <summary>Implemented improvements</summary>
+        <p>Implemented a LinkedHashMap keyed by contact ID, preserved insertion order, and verified add, find, update, delete, duplicate, missing-ID, and snapshot behavior. The narrative documents expected complexity and explicitly distinguishes it from a measured benchmark.</p>
       </details>
       <ul class="project-card__stack" aria-label="Enhancement focus">
         <li class="project-card__badge project-card__badge--language">JUnit 5</li>
         <li class="project-card__badge project-card__badge--framework">Boundary Tests</li>
         <li class="project-card__badge project-card__badge--platform">Test Coverage</li>
       </ul>
-      <a class="project-card__link" href="{{ '/enhancement-two/' | relative_url }}">Explore enhancement 2</a>
+      <a class="project-card__link" href="{{ '/enhancement-two/' | relative_url }}">Review implemented enhancement 2</a>
     </div>
   </article>
 
@@ -157,18 +158,18 @@ author_profile: false
     <div class="project-card__content">
       <p class="project-card__category">Enhancement 3</p>
       <h3>Data Integrity and Security</h3>
-      <p>Improve data handling and protection with unique identifiers, defensive validation, predictable failures, and dependency analysis.</p>
+      <p>Improve data handling and protection with SQLite persistence, unique identifiers, parameterized SQL, and defensive validation.</p>
       <p class="project-card__match" hidden>Matches selected skill</p>
       <details class="project-card__details">
-        <summary>Planned improvements</summary>
-        <p>Separate persistence from service rules with a repository interface and database-backed implementation, then verify storage, retrieval, duplicate rejection, and persistence across application runs.</p>
+        <summary>Implemented improvements</summary>
+        <p>Added a SQLite repository behind a repository interface and verified persistence across repository instances, duplicate rejection, updates, deletion, and missing-ID behavior with JUnit 5 integration tests.</p>
       </details>
       <ul class="project-card__stack" aria-label="Enhancement focus">
         <li class="project-card__badge project-card__badge--language">Data Integrity</li>
         <li class="project-card__badge project-card__badge--framework">Security</li>
         <li class="project-card__badge project-card__badge--platform">Data Analysis</li>
       </ul>
-      <a class="project-card__link" href="{{ '/enhancement-three/' | relative_url }}">Explore enhancement 3</a>
+      <a class="project-card__link" href="{{ '/enhancement-three/' | relative_url }}">Review implemented enhancement 3</a>
     </div>
   </article>
 </section>

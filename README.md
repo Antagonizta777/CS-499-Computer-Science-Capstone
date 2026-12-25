@@ -1,18 +1,21 @@
 # CS-499 Computer Science Capstone ePortfolio
 
-An ePortfolio presenting a computer science capstone project through a CS-320 code review, three enhancement plans, and a professional self-assessment.
+An ePortfolio presenting a computer science capstone project through a CS-320
+code review, three completed enhancement narratives, and a professional
+self-assessment.
 
 **Live portfolio:** [antagonizta777.github.io/CS-499-Computer-Science-Capstone](https://antagonizta777.github.io/CS-499-Computer-Science-Capstone/)
 
 ## Portfolio contents
 
 - **Code review:** Analysis of the CS-320 Contact Service, its tests, and opportunities to improve reliability and maintainability.
-- **Enhancement 1 — Software Engineering and Design:** Planned improvements to validation and service behavior, plus a proposed JavaFX interface for viewing and managing contacts.
-- **Enhancement 2 — Algorithms and Data Structures:** A planned map-based approach to contact lookup and automated testing.
-- **Enhancement 3 — Data Integrity and Security:** Planned work on persistence, validation, and data protection.
+- **Enhancement 1 — Software Engineering and Design:** Implemented centralized validation, immutable contacts, and repository separation.
+- **Enhancement 2 — Algorithms and Data Structures:** Implemented a LinkedHashMap-backed contact index and documented complexity trade-offs.
+- **Enhancement 3 — Database Integration:** Implemented SQLite persistence with parameterized SQL and JUnit integration tests.
 - **Professional self-assessment:** Reflection on technical skills, collaboration, and career goals.
 
-The enhancement pages describe planned work; they will be updated with implementation details and results as that work is completed. The CS-320 source project is maintained separately in the [CS-320 repository](https://github.com/Antagonizta777/CS-320-Software-Test-Automation-QA).
+The original CS-320 source is preserved in `artifacts/original/`, and the
+enhanced implementation is preserved in `artifacts/enhanced/`.
 
 ## Features
 
@@ -52,6 +55,7 @@ bundle exec jekyll build
 _includes/       Shared head markup, styles, and theme behavior
 assets/images/   Portfolio images and illustrations
 index.md         Portfolio home page and artifact cards
+artifacts.md     Original/enhanced artifact library
 code-review.md   CS-320 code review
 enhancement-*.md Enhancement narratives
 professional-self-assessment.md

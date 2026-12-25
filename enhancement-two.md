@@ -6,16 +6,49 @@ permalink: /enhancement-two/
 
 ### Artifact and focus
 
-The CS 320 `ContactService` stores contacts in an `ArrayList`. Adding a contact checks for a duplicate ID by scanning the list, and finding a contact also scans the list. Both operations are linear in the number of contacts. This is simple and appropriate for a small in-memory example, but it gives me a concrete opportunity to apply what I learned about data structures and efficiency.
+The original CS-320 `ContactService` stores contacts in an `ArrayList`. Adding
+a contact checks duplicate IDs by scanning the list, and finding a contact
+also scans the list. This is appropriate for a small exercise but is a concrete
+opportunity to apply data structures and algorithmic reasoning.
 
-### Planned improvement
+### Implemented improvement
 
-I plan to replace the list-based lookup with a map keyed by contact ID. A `LinkedHashMap` would allow direct ID-based access while preserving insertion order if that behavior is useful. The service can use the key to check for duplicates, find a contact, or remove one without repeating a full list scan. I will preserve the existing public operations and define how null and missing IDs are handled.
+The enhanced in-memory repository uses
+`LinkedHashMap<String, Contact>`. ID lookup, duplicate detection, update
+lookup, and deletion use the contact ID as the key. `LinkedHashMap` preserves
+insertion order for repeatable listing.
 
-### How I will demonstrate the outcome
+| Operation | Original ArrayList | Enhanced LinkedHashMap |
+| --- | --- | --- |
+| Add and duplicate check | O(n) | Expected O(1) |
+| Find by ID | O(n) | Expected O(1) |
+| Update by ID | O(n) | Expected O(1) |
+| Delete by ID | O(n) | Expected O(1) |
+| List | O(n) | O(n) |
 
-JUnit tests will verify that contacts can be added, found, updated, and deleted by ID; duplicate IDs are rejected; and the selected behavior for unknown IDs remains consistent. I will compare the algorithmic cost of list scans with map-based lookup and explain the tradeoff: map access is typically constant time, while a list scan grows with the number of contacts. I will avoid claiming a measured performance improvement unless I run a reproducible benchmark.
+The analysis does not claim a measured benchmark. It distinguishes expected
+hash-map behavior from a measured performance improvement.
 
-This enhancement will show how choosing a data structure based on access patterns can improve scalability without changing the user's expected service behavior. The final narrative will document the implementation and test results after the work is completed.
+### Validation evidence
+
+The 39-check harness verifies add, find, duplicate, update, delete, missing-ID,
+list-order, and snapshot behavior. JUnit 5 tests also cover SQLite operations.
+The implementation is reproducible without a graphical interface.
+
+### Reflection
+
+The challenge was preserving familiar service behavior while changing storage.
+Centralizing key validation and using `Optional` made missing results explicit
+and prevented update code from silently using inconsistent behavior.
+
+This enhancement fully supports the algorithm and data-structures outcome and
+partially or fully supports software engineering, testing, communication, and
+security outcomes.
+
+### Artifact files
+
+- [Algorithm and complexity analysis](https://github.com/Antagonizta777/CS-320-1/blob/main/CS499/section-3-algorithms/algorithm-analysis.md)
+- [Directory implementation](https://github.com/Antagonizta777/CS-320-1/blob/main/CS499/src/main/java/edu/snhu/cs499/contact/ContactDirectory.java)
+- [In-memory repository](https://github.com/Antagonizta777/CS-320-1/blob/main/CS499/src/main/java/edu/snhu/cs499/contact/InMemoryContactRepository.java)
 
 [Back to the portfolio]({{ '/' | relative_url }})
