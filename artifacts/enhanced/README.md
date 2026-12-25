@@ -15,7 +15,9 @@ all original CS-320 files. The updated Java implementation is isolated under
 | 5. Security mindset | [Security design](section-5-security/security-design.md) | Explicit validation, threat assumptions, mitigations, and known limitations. |
 
 The implementation consists of an immutable `Contact` model, an indexed
-`ContactDirectory`, and a dependency-free executable test harness. Code
+`ContactDirectory`, a SQLite persistence layer, and a SQLite authentication
+repository using salted PBKDF2 password hashes. A dependency-free executable
+test harness remains available for the original directory behavior. Code
 comments use source keys such as `[OWASP-1]`; see [References](references.md)
 for the full citations and the specific design choices each citation supports.
 

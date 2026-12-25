@@ -23,6 +23,10 @@ portfolio documents.
   https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
   Supports using parameterized queries so values are treated as data rather
   than executable SQL syntax.
+- **[OWASP-3]** OWASP Foundation. (n.d.). *Password Storage Cheat Sheet*.
+  https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+  Supports salted, adaptive password-hashing algorithms and avoiding plaintext
+  or reversible password storage.
 - **[Google-1]** Google. (n.d.). *Google Engineering Practices: Code Review*.
   https://google.github.io/eng-practices/review/
   Supports focused, understandable changes and clear, actionable review

@@ -81,8 +81,11 @@ parameterized statements, field constraints, and temporary-database tests.
 
 The enhancement added persistence across repository instances, while the
 repository contract allows in-memory or database implementations to be tested
-separately. It does not add authentication or encryption, and the portfolio
-identifies those as remaining production requirements.
+separately. I also added SQLite-backed account registration and authentication
+with random salts and PBKDF2-HMAC-SHA256 password hashes. The implementation
+does not add role authorization, secure sessions, MFA, account lockout,
+encryption at rest, or audit retention, and the portfolio identifies those as
+remaining production requirements.
 
 ## Security
 
@@ -95,8 +98,10 @@ objects, parameterized SQLite statements, and database constraints.
 
 My current security mindset is to define the trust boundary first. Validation
 does not replace authentication or authorization. Parameterized SQL does not
-replace encrypted storage or access control. Unit tests demonstrate specific
-behaviors, but they do not prove overall security.
+replace encrypted storage or access control. The authentication enhancement
+adds salted password hashing, duplicate-account protection, and constant-time
+hash comparison, but it is not a complete identity system. Unit tests
+demonstrate specific behaviors, but they do not prove overall security.
 
 ## Portfolio synthesis
 
@@ -106,14 +111,16 @@ The three artifacts are one coherent set rather than unrelated improvements:
   encapsulated, and independently testable.
 - **Algorithms and data structures** improves common ID operations and explains
   their complexity and trade-offs.
-- **Database integration** preserves contact data beyond application lifetime
-  and protects integrity through constraints and parameterized operations.
+- **Database integration** preserves contact data beyond application lifetime,
+  protects integrity through constraints and parameterized operations, and
+  adds SQLite-backed account authentication with salted password hashes.
 
 Together, they demonstrate growth from basic class validation to a modular
 artifact with testable rules, scalable in-memory lookup, and persistent storage.
 They also show remaining limitations: a desktop UI was not part of the original
-artifact, the database lacks production authentication and encryption, and a
-real human code review should be preserved as evidence rather than inferred.
+artifact, the database lacks role authorization, secure sessions, MFA,
+encryption at rest, and audit controls, and a real human code review should
+be preserved as evidence rather than inferred.
 
 As I enter the computer science field, I will continue building in this pattern:
 start with stakeholder and requirement context, choose the simplest appropriate

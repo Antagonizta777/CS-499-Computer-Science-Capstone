@@ -31,6 +31,8 @@ repository.
 - [In-memory repository](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/blob/main/artifacts/enhanced/src/main/java/edu/snhu/cs499/contact/InMemoryContactRepository.java)
 - [SQLite repository](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/blob/main/artifacts/enhanced/src/main/java/edu/snhu/cs499/contact/SQLiteContactRepository.java)
 - [SQLite JUnit integration tests](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/blob/main/artifacts/enhanced/src/test/java/edu/snhu/cs499/contact/SQLiteContactRepositoryTest.java)
+- [SQLite authentication implementation](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/blob/main/artifacts/enhanced/src/main/java/edu/snhu/cs499/auth/SQLiteAuthenticationRepository.java)
+- [Authentication JUnit tests](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/blob/main/artifacts/enhanced/src/test/java/edu/snhu/cs499/auth/SQLiteAuthenticationRepositoryTest.java)
 - [39-check harness](https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone/blob/main/artifacts/enhanced/src/test/java/edu/snhu/cs499/contact/ContactDirectoryChecks.java)
 
 Local copies are available under `artifacts/enhanced/` in this portfolio
