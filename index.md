@@ -21,9 +21,9 @@ author_profile: false
     height="120"
   >
   <nav class="portfolio-hero__actions" aria-label="Portfolio sections">
-    <a class="portfolio-hero__primary" href="#capstone-artifacts">View CS 320 work</a>
-    <a class="portfolio-hero__secondary" href="https://github.com/Antagonizta777/CS-320-Software-Test-Automation-QA" target="_blank" rel="noopener">View source repository</a>
-    <a class="portfolio-hero__secondary" href="{{ '/professional-self-assessment/' | relative_url }}">Professional assessment</a>
+    <a class="portfolio-hero__primary" href="{{ '/professional-self-assessment/' | relative_url }}">Professional Assessment</a>
+    <a class="portfolio-hero__secondary" href="https://github.com/Antagonizta777/CS-320-Software-Test-Automation-QA" target="_blank" rel="noopener">View CS 320 Repository</a>
+    <a class="portfolio-hero__secondary" href="https://github.com/Antagonizta777/CS-499-Computer-Science-Capstone" target="_blank" rel="noopener">View Source Repository</a>
   </nav>
 </section>
 

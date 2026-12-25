@@ -247,6 +247,8 @@
     font-size: 0.9rem;
     font-weight: 800;
     padding: 0.65rem 0.9rem;
+    text-align: center;
+    text-decoration: none;
   }
 
   .portfolio-hero__primary {
@@ -259,7 +261,20 @@
   }
 
   .portfolio-hero__secondary {
+    background: #fff;
+    color: #3346a0;
     border: 1px solid #5269c7;
+  }
+
+  .portfolio-hero__secondary:hover {
+    background: #e8eaff;
+    color: #293b91;
+  }
+
+  .portfolio-hero__primary:focus-visible,
+  .portfolio-hero__secondary:focus-visible {
+    outline: 3px solid #82aaff;
+    outline-offset: 3px;
   }
 
   .portfolio-overview {
@@ -534,7 +549,14 @@
   }
 
   html[data-theme="dark"] .portfolio-hero__secondary {
+    background: #1d1d1d;
     border-color: #a8b7ff;
+    color: #d8e0ff;
+  }
+
+  html[data-theme="dark"] .portfolio-hero__secondary:hover {
+    background: #303960;
+    color: #fff;
   }
 
   .theme-toggle {
