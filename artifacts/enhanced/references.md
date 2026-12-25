@@ -19,6 +19,10 @@ portfolio documents.
   https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html
   Supports validating untrusted input as early as possible, applying
   allowlists where appropriate, and checking format and length.
+- **[OWASP-2]** OWASP Foundation. (n.d.). *SQL Injection Prevention Cheat Sheet*.
+  https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
+  Supports using parameterized queries so values are treated as data rather
+  than executable SQL syntax.
 - **[Google-1]** Google. (n.d.). *Google Engineering Practices: Code Review*.
   https://google.github.io/eng-practices/review/
   Supports focused, understandable changes and clear, actionable review

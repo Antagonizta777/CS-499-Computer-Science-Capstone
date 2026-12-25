@@ -26,6 +26,24 @@ The implementation also protects callers from mutable collection state by
 returning `List.copyOf(...)` snapshots. It uses `Optional` for valid-but-missing
 lookups instead of an ambiguous `null` return.
 
+### Code example: validate before storing
+
+```java
+static String validatePhone(String value) {
+    if (value == null || !PHONE.matcher(value).matches()) {
+        throw new IllegalArgumentException("Phone must contain exactly 10 ASCII digits");
+    }
+    return value;
+}
+```
+
+This method accepts only a ten-digit ASCII phone value and rejects invalid
+input before it becomes part of a `Contact`. Applying validation at the model
+boundary reduces the chance that different callers store inconsistent data;
+the allowlist and length check follow OWASP input-validation guidance
+([OWASP-1]). The constructor and update methods reuse this rule, so a failed
+update cannot silently bypass the original requirement.
+
 ### How the enhancement improved the artifact
 
 - The model and repository have distinct responsibilities.

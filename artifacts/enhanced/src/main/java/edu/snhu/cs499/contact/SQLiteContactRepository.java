@@ -41,8 +41,8 @@ public final class SQLiteContactRepository implements ContactRepository, AutoClo
 
     private void createSchema() throws SQLException {
         // [OWASP-1] Constraints provide defense in depth if another application
-        // writes outside the validated Java API, while parameterized statements
-        // prevent caller text from being interpreted as SQL.
+        // writes outside the validated Java API. [OWASP-2] Parameterized
+        // statements keep caller text from being interpreted as SQL.
         String sql = "CREATE TABLE IF NOT EXISTS contacts ("
                 + "contact_id TEXT PRIMARY KEY,"
                 + "first_name TEXT NOT NULL,"
@@ -66,7 +66,7 @@ public final class SQLiteContactRepository implements ContactRepository, AutoClo
         if (contact == null) {
             throw new IllegalArgumentException("Contact must not be null");
         }
-        // [OWASP-1] Placeholder parameters separate contact values from SQL syntax,
+        // [OWASP-2] Placeholder parameters separate contact values from SQL syntax,
         // preventing user values from changing the intent of the database command.
         String sql = "INSERT INTO contacts "
                 + "(contact_id, first_name, last_name, phone, address) "
@@ -134,7 +134,7 @@ public final class SQLiteContactRepository implements ContactRepository, AutoClo
         if (contact == null) {
             throw new IllegalArgumentException("Contact must not be null");
         }
-        // [OWASP-1] Parameterized update values prevent SQL injection and the
+        // [OWASP-2] Parameterized update values prevent SQL injection and the
         // contactId WHERE parameter targets only the intended primary-key row.
         String sql = "UPDATE contacts SET first_name = ?, last_name = ?, "
                 + "phone = ?, address = ? WHERE contact_id = ?";

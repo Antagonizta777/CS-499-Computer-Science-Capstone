@@ -18,6 +18,24 @@ The enhanced in-memory repository uses
 lookup, and deletion use the contact ID as the key. `LinkedHashMap` preserves
 insertion order for repeatable listing.
 
+### Code example: index by contact ID
+
+```java
+private final Map<String, Contact> contacts = new LinkedHashMap<>();
+
+public synchronized Optional<Contact> findById(String contactId) {
+    Contact.validateContactId(contactId);
+    return Optional.ofNullable(contacts.get(contactId));
+}
+```
+
+The map makes the contact ID the lookup key, so retrieval no longer scans each
+list item. `LinkedHashMap` also keeps insertion order for stable listings.
+Java documents expected constant-time basic operations when hash values are
+properly dispersed; this is an expected complexity, not a benchmark result
+([Java-1]). `Optional` represents a valid ID with no matching contact without
+returning `null` ([Java-2]).
+
 | Operation | Original ArrayList | Enhanced LinkedHashMap |
 | --- | --- | --- |
 | Add and duplicate check | O(n) | Expected O(1) |

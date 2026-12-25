@@ -22,6 +22,25 @@ supports repeatable tests. Previous program work includes SQLite in a mobile
 weight-tracking app, MongoDB in a Python dashboard, and MongoDB/Mongoose in
 the Travlr full-stack application.
 
+### Code example: parameterized database write
+
+```java
+String sql = "INSERT INTO contacts "
+        + "(contact_id, first_name, last_name, phone, address) "
+        + "VALUES (?, ?, ?, ?, ?)";
+try (Connection connection = connect();
+     PreparedStatement statement = connection.prepareStatement(sql)) {
+    bind(statement, contact);
+    statement.executeUpdate();
+}
+```
+
+The question marks keep contact values separate from the SQL command. The
+`bind` method supplies each field as a parameter, so user-provided text is
+treated as data instead of SQL syntax. This is the database-specific
+parameterized-query practice recommended by OWASP ([OWASP-2]). The try-with-
+resources block also closes the statement and connection after the operation.
+
 ### Validation evidence
 
 Three JUnit 5 SQLite integration tests passed:
