@@ -107,11 +107,11 @@ author_profile: false
     <div class="project-card__content">
       <p class="project-card__category">Enhancement 1</p>
       <h3>Software Engineering and Design</h3>
-      <p>Strengthen the model-service architecture with clearer validation, maintainable operations, and consistent testable behavior.</p>
+      <p>Strengthen the Java model-service design and plan a clear JavaFX interface for viewing and managing contacts.</p>
       <p class="project-card__match" hidden>Matches selected skill</p>
       <details class="project-card__details">
         <summary>Planned improvements</summary>
-        <p>Centralize field validation, require ten-digit phone numbers, define deliberate behavior for invalid inputs and missing contacts, and test that failed updates leave existing data unchanged.</p>
+        <p>Centralize field validation, require ten-digit phone numbers, and define behavior for invalid inputs and missing contacts. Plan a JavaFX interface with a searchable contact table, clear add/edit forms, inline validation feedback, and delete confirmation. Keep the UI separate from the service and route changes through its existing operations.</p>
       </details>
       <ul class="project-card__stack" aria-label="Enhancement focus">
         <li class="project-card__badge project-card__badge--language">Modularity</li>
