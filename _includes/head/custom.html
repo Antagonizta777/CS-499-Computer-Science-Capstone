@@ -172,11 +172,24 @@
     font: inherit;
     font-size: 0.85rem;
     padding: 0.4rem 0.75rem;
+    transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+  }
+
+  .portfolio-control-group button:hover {
+    background: #e8eaff;
+    border-color: #5269c7;
+    color: #293b91;
   }
 
   .portfolio-control-group button[aria-pressed="true"] {
     background: #5269c7;
     border-color: #5269c7;
+    color: #fff;
+  }
+
+  .portfolio-control-group button[aria-pressed="true"]:hover {
+    background: #4057b4;
+    border-color: #4057b4;
     color: #fff;
   }
 
@@ -473,10 +486,21 @@
     color: #e8e8e8;
   }
 
+  html[data-theme="dark"] .portfolio-control-group button:hover {
+    background: #303960;
+    border-color: #a8b7ff;
+    color: #fff;
+  }
+
   html[data-theme="dark"] .portfolio-control-group button[aria-pressed="true"] {
     background: #5269c7;
     border-color: #8193e3;
     color: #fff;
+  }
+
+  html[data-theme="dark"] .portfolio-control-group button[aria-pressed="true"]:hover {
+    background: #4057b4;
+    border-color: #a8b7ff;
   }
 
   html[data-theme="dark"] .project-card.is-skill-match {
