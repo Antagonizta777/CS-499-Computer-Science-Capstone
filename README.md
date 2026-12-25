@@ -50,6 +50,20 @@ To build the site without starting the development server:
 bundle exec jekyll build
 ```
 
+## Gemfile dependencies
+
+The `Gemfile` lists the Ruby packages required to build this Jekyll site:
+
+- **Jekyll** generates the static pages from Markdown and template files.
+- **jekyll-include-cache** caches reusable Jekyll include output.
+- **jekyll-remote-theme** downloads the Minimal Mistakes theme configured in `_config.yml`.
+- **csv** provides CSV parsing support used during the build environment.
+- **bigdecimal** provides decimal arithmetic used during the build environment.
+
+`Gemfile.lock` records the exact dependency versions and checksums resolved for
+a consistent build. Run `bundle update` to intentionally update those resolved
+versions, then run `bundle install` to install the locked dependencies.
+
 ## Repository layout
 
 ```text
