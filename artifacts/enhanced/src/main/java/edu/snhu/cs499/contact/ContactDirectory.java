@@ -14,6 +14,8 @@ public final class ContactDirectory {
     private final Map<String, Contact> contacts = new LinkedHashMap<>();
 
     public synchronized void add(Contact contact) {
+        // [OWASP-1] The null and duplicate checks happen before storage so an
+        // invalid or conflicting contact cannot replace an existing directory entry.
         if (contact == null) {
             throw new IllegalArgumentException("Contact must not be null");
         }
@@ -25,6 +27,8 @@ public final class ContactDirectory {
 
     // [Java-2] Optional makes the valid-but-missing lookup result explicit to callers.
     public synchronized Optional<Contact> findById(String contactId) {
+        // [Java-2] Optional distinguishes a valid ID with no match from an
+        // invalid ID or an unexpected null, making caller behavior explicit.
         Contact.validateContactId(contactId);
         return Optional.ofNullable(contacts.get(contactId));
     }
@@ -35,6 +39,8 @@ public final class ContactDirectory {
     }
 
     public synchronized boolean updateFirstName(String contactId, String firstName) {
+        // [OWASP-1] Validate both the key and replacement before mutating the
+        // map; a failed validation leaves the prior contact unchanged.
         Contact.validateContactId(contactId);
         Contact.validateName(firstName, "first name");
         Contact current = contacts.get(contactId);
@@ -68,6 +74,8 @@ public final class ContactDirectory {
     }
 
     public synchronized boolean updateAddress(String contactId, String address) {
+        // [OWASP-1] This same boundary-validation pattern is used for every
+        // field so creation and update behavior remain consistent.
         Contact.validateContactId(contactId);
         Contact.validateAddress(address);
         Contact current = contacts.get(contactId);

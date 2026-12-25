@@ -25,6 +25,8 @@ public final class ContactDirectoryChecks {
     }
 
     private void acceptsValidBoundaryValues() {
+        // [ISTQB-1] Boundary-valid values confirm that the exact allowed limits
+        // are accepted rather than being one character too restrictive.
         Contact contact = new Contact(
                 "1234567890",
                 "1234567890",
@@ -39,6 +41,8 @@ public final class ContactDirectoryChecks {
     }
 
     private void rejectsInvalidValues() {
+        // [ISTQB-1] Equivalence classes and negative boundary cases verify that
+        // null, blank, malformed, overlong, and non-ASCII values fail predictably.
         expectIllegalArgument(() -> new Contact(null, "A", "B", "0123456789", "Street"),
                 "null ID is rejected");
         expectIllegalArgument(() -> new Contact(" ", "A", "B", "0123456789", "Street"),

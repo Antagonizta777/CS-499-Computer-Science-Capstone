@@ -13,6 +13,8 @@ import org.junit.jupiter.api.Test;
 class SQLiteContactRepositoryTest {
     @Test
     void storesAndRetrievesAContactAcrossRepositoryInstances() throws Exception {
+        // [ISTQB-1] A temporary database makes this persistence test repeatable
+        // and proves behavior across repository instances instead of process state.
         Path database = Files.createTempFile("cs499-contact-", ".sqlite");
         Files.delete(database);
 
@@ -32,6 +34,8 @@ class SQLiteContactRepositoryTest {
 
     @Test
     void rejectsDuplicateIdsAndPreservesExistingData() throws Exception {
+        // [ISTQB-1] The negative duplicate case verifies that failure leaves
+        // the existing record unchanged, not only that an exception occurs.
         Path database = Files.createTempFile("cs499-contact-", ".sqlite");
         Files.delete(database);
 
@@ -52,6 +56,8 @@ class SQLiteContactRepositoryTest {
 
     @Test
     void updatesDeletesAndDoesNotMutateMissingRecords() throws Exception {
+        // [ISTQB-1] Positive update/delete cases and missing-ID assertions
+        // cover the main state transitions and their documented false/no-result outcomes.
         Path database = Files.createTempFile("cs499-contact-", ".sqlite");
         Files.delete(database);
 

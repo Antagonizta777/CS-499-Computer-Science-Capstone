@@ -6,6 +6,8 @@ import java.util.Map;
 import java.util.Optional;
 
 public final class InMemoryContactRepository implements ContactRepository {
+    // [Java-1] LinkedHashMap provides expected constant-time ID operations and
+    // retains insertion order for stable, predictable listing.
     private final Map<String, Contact> contacts = new LinkedHashMap<>();
 
     @Override
@@ -33,6 +35,8 @@ public final class InMemoryContactRepository implements ContactRepository {
 
     @Override
     public synchronized List<Contact> list() {
+        // [Java-3] List.copyOf returns an unmodifiable snapshot; callers receive
+        // data but cannot alter the repository's private backing map.
         return List.copyOf(contacts.values());
     }
 
