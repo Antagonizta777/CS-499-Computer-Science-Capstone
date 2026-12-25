@@ -20,6 +20,7 @@ The enhancement pages describe planned work; they will be updated with implement
 - Project filtering by artifact category and technical skill.
 - Light and dark themes, with the selected theme saved in the browser.
 - Keyboard focus indicators and accessible labels for interactive controls.
+- A YouTube narration link on the home page when `video_narration_url` is set in `_config.yml`.
 
 ## Built with
 

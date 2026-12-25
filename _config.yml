@@ -3,6 +3,7 @@ name: CS-499 Computer Science Capstone ePortfolio
 description: Capstone project portfolio
 url: https://antagonizta777.github.io
 baseurl: /CS-499-Computer-Science-Capstone
+video_narration_url: ""
 remote_theme: mmistakes/minimal-mistakes
 minimal_mistakes_skin: default
 search: false
