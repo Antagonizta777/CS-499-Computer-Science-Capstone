@@ -6,11 +6,11 @@ import java.util.Map;
 import java.util.Optional;
 
 /**
- * In-memory contact directory keyed by immutable contact ID.
+ * In-memory contact directory mapping immutable contact IDs directly to contacts.
  */
 public final class ContactDirectory {
-    // [Java-1] Expected constant-time basic operations suit ID lookups; LinkedHashMap
-    // also preserves insertion order for predictable listing.
+    // [Java-1] The ID is the key, so lookups avoid scanning every contact.
+    // LinkedHashMap also preserves insertion order for predictable listing.
     private final Map<String, Contact> contacts = new LinkedHashMap<>();
 
     public synchronized void add(Contact contact) {
@@ -30,6 +30,7 @@ public final class ContactDirectory {
         // [Java-2] Optional distinguishes a valid ID with no match from an
         // invalid ID or an unexpected null, making caller behavior explicit.
         Contact.validateContactId(contactId);
+        // The contact ID is the map key; get returns its contact without a list scan.
         return Optional.ofNullable(contacts.get(contactId));
     }
 

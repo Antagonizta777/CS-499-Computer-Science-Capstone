@@ -29,10 +29,13 @@ public synchronized Optional<Contact> findById(String contactId) {
 }
 ```
 
-The map makes the contact ID the lookup key, so retrieval no longer scans each
-list item. `LinkedHashMap` also keeps insertion order for stable listings.
-Java documents expected constant-time basic operations when hash values are
-properly dispersed; this is an expected complexity, not a benchmark result
+Each map entry associates a contact ID key with its `Contact` value.
+`findById` validates the requested ID, retrieves its value with
+`contacts.get(contactId)`, and wraps a missing result as `Optional.empty()`.
+Unlike the original `ArrayList` loop, this does not inspect contacts one by
+one. `LinkedHashMap` also keeps insertion order for stable listings. Java
+documents expected constant-time basic operations when hash values are
+properly dispersed; this is expected complexity, not a benchmark result
 ([Java-1]). `Optional` represents a valid ID with no matching contact without
 returning `null` ([Java-2]).
 
