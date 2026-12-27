@@ -11,7 +11,7 @@ This is a useful foundation: the model and service have separate responsibilitie
 ## Code review presentation
 
 <video controls preload="metadata" style="width:100%;max-width:900px" aria-label="CS 320 code review presentation">
-  <source src="{{ '/cs320_contact_service_intro (2).mp4' | relative_url }}" type="video/mp4">
+  <source src="{{ '/assets/videos/code-review.mp4' | relative_url }}" type="video/mp4">
   Your browser does not support embedded HTML5 video.
 </video>
 

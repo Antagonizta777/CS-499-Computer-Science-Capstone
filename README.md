@@ -69,6 +69,7 @@ versions, then run `bundle install` to install the locked dependencies.
 ```text
 _includes/       Shared head markup, styles, and theme behavior
 assets/images/   Portfolio images and illustrations
+assets/videos/   Code review presentation and portfolio videos
 index.md         Portfolio home page and artifact cards
 artifacts.md     Original/enhanced artifact library
 code-review.md   CS-320 code review
