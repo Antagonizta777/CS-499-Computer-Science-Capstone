@@ -72,7 +72,7 @@ author_profile: false
   <article id="code-review" class="project-card" data-project-category="review" data-skills="software-design testing">
     <img
       class="project-card__image"
-      src="{{ '/assets/images/project-placeholder.svg' | relative_url }}"
+      src="{{ '/assets/images/code-review-image.jpg' | relative_url }}"
       alt="Illustration representing a code review"
       loading="lazy"
     >
@@ -101,7 +101,7 @@ author_profile: false
   <article id="enhancement-one" class="project-card" data-project-category="enhancement" data-skills="software-design testing security">
     <img
       class="project-card__image"
-      src="{{ '/assets/images/project-placeholder.svg' | relative_url }}"
+      src="{{ '/assets/images/software-engineering-and-design.jpg' | relative_url }}"
       alt="Illustration representing software design enhancements"
       loading="lazy"
     >
@@ -126,7 +126,7 @@ author_profile: false
   <article id="enhancement-two" class="project-card" data-project-category="enhancement" data-skills="testing data-structures">
     <img
       class="project-card__image"
-      src="{{ '/assets/images/project-placeholder.svg' | relative_url }}"
+      src="{{ '/assets/images/algorithms-and-testing.jpg' | relative_url }}"
       alt="Illustration representing algorithms and data structure enhancements"
       loading="lazy"
     >
@@ -151,7 +151,7 @@ author_profile: false
   <article id="enhancement-three" class="project-card" data-project-category="enhancement" data-skills="databases security">
     <img
       class="project-card__image"
-      src="{{ '/assets/images/project-placeholder.svg' | relative_url }}"
+      src="{{ '/assets/images/data-integrity-and-security.jpg' | relative_url }}"
       alt="Illustration representing database enhancements"
       loading="lazy"
     >
